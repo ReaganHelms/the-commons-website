@@ -107,17 +107,6 @@ body {
     object-position: center;
 }
 
-.link-item img[src="trr-nav-logo.png"] {
-    object-fit: cover;
-    object-position: center;
-}
-
-.link-item img[src="venue-nav-logo.webp"] {
-    object-fit: contain;
-    object-position: center;
-    filter: brightness(0) saturate(100%);
-}
-
 /* Special Contact Button Styling */
 .contact-button-special {
     background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%) !important;
@@ -137,10 +126,6 @@ body {
 
 .link-item:hover .link-logo {
     filter: brightness(1) invert(1);
-}
-
-.link-item:hover img[src="venue-nav-logo.webp"] {
-    filter: brightness(0) saturate(100%) invert(1) !important;
 }
 
 .ripple {
@@ -761,28 +746,6 @@ body {
         border-color: #2980b9 !important;
         box-shadow: 0 8px 20px rgba(52, 152, 219, 0.5);
     }
-    
-    /* Venue logo in dark mode */
-    .link-item img[src="venue-nav-logo.webp"] {
-        filter: brightness(0) saturate(100%) invert(1);
-    }
-}
-
-/* TRR Composite Header */
-.trr-composite-header {
-    position: relative;
-}
-
-.trr-logo-overlay {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: auto;
-    height: 40%;
-    max-width: 60%;
-    object-fit: contain;
-    z-index: 10;
 }
 
 /* Commons Logo Styling */
@@ -792,16 +755,6 @@ body {
     padding: 4px;
 }
 
-/* Venue Pricing Text Consistency */
-#venue-pricing, #wedding-pricing {
-    color: #333;
-}
-
-#venue-pricing p, #wedding-pricing p,
-#venue-pricing li, #wedding-pricing li {
-    color: #333;
-}
-
 /* Image Cropping Adjustments */
 .card-header img[src="commons-card-new.png"] {
     object-position: center top;
@@ -809,16 +762,4 @@ body {
 
 .card-header img[src="church-card-new.png"] {
     object-position: center 10%;
-}
-
-#venue-card .card-header {
-    height: 200px;
-    overflow: hidden;
-}
-
-.card-header img[src="The Commons Venu.png"] {
-    object-position: center;
-    object-fit: cover;
-    width: 100%;
-    height: 200px;
 }
